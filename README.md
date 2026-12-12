@@ -10,6 +10,9 @@ Software engineer and PhD student in Enterprise Systems with an M.S. in Informat
 
 | Project | What it shows | Stack |
 |---|---|---|
+| [RAG hybrid retrieval & reranking](https://github.com/sumanth4005/rag-hybrid-retrieval-reranking) | Chunking strategies, BM25 vs dense vs hybrid (RRF), reranking and cited JSON answers; best setup 90.9% recall@1, MRR 0.94 on 44 questions | Python, scikit-learn, rank-bm25 |
+| [Tool-calling agent with guardrails](https://github.com/sumanth4005/tool-calling-agent-guardrails) | Function calling with output validation, tool retries, model fallback and tracing; task success held at 100% vs 33% naive under 30% bad model outputs | Python |
+| [LLM observability & monitoring](https://github.com/sumanth4005/llm-observability-monitoring) | Traces latency, tokens, cost, errors and quality to SQLite; dashboard and release gate comparing prompt/model versions | Python, SQLite, pandas |
 | [BankBuddy: RAG banking chatbot](https://github.com/sumanth4005/bankbuddy-chatbot) · [live demo](https://bankbuddy-chatbot.streamlit.app) | Answers only from retrieved FAQs; PII blocking and human handoff. 83% top-1 / 97% top-3 retrieval on unseen questions; ~5x faster with a lighter LLM | Python, sentence-transformers, Gemini API, Streamlit |
 | [LLM eval harness](https://github.com/sumanth4005/llm-eval-harness) | Go/no-go release gate: correctness, groundedness, PII leaks, refusals. v1 NO-GO, v2 GO (100% grounded, 0 PII leaks) | Python (standard library), unittest |
 | [RAG retrieval evaluation](https://github.com/sumanth4005/rag-retrieval-eval) | TF-IDF, BM25 and hybrid retrievers from scratch; BM25 93.3% hit@3, MRR 0.849, with error analysis | Python, NumPy |
