@@ -1,6 +1,10 @@
 # Hi, I'm Sumanth Manthena
 
-PhD student in Enterprise Systems and M.S. Information Systems graduate (4.0 GPA). I build, evaluate and document practical AI applications in Python, taking them from prototype to something people can rely on: grounded answers, safety guardrails, human handoff and measured results.
+Software engineer and PhD student in Enterprise Systems with an M.S. in Information Systems (4.0 GPA). I build, evaluate and document practical AI and data applications in Python, taking them from prototype to something people can rely on: grounded answers, safety guardrails, human handoff and measured results.
+
+## Experience
+- **Software Engineer, Profile DM Inc** (May 2024 – Aug 2026): Python/SQL workflows, ETL pipelines and REST API integrations for a financial services client; data validation, testing and CI/CD release support.
+- **Software Engineer, Deloitte** (May 2021 – May 2022, India): enterprise application enhancements, SQL, integrations, testing and technical documentation for client projects.
 
 ## Projects
 
@@ -15,9 +19,8 @@ PhD student in Enterprise Systems and M.S. Information Systems graduate (4.0 GPA
 ## What I work with
 - **AI and LLMs:** RAG, semantic search, TF-IDF / BM25 retrieval, Gemini API, prompt design, guardrails (PII blocking, human handoff)
 - **Evaluation:** test-set design, accuracy / F1, hit@k and MRR, groundedness and hallucination checks, release gates
-- **Data and ML:** Python, pandas, NumPy, scikit-learn, matplotlib, forecasting, anomaly detection, drift checks
-- **Tools:** Streamlit, Gradio, Git and GitHub, unittest, Jupyter / Colab
-- **Planning and documentation:** product requirements, user stories, prioritized recommendations, technical write-ups
+- **Data and ML:** Python, SQL, pandas, NumPy, scikit-learn, matplotlib, forecasting, anomaly detection, drift checks
+- **Engineering:** ETL pipelines, REST APIs, unit and integration testing, CI/CD, Git and GitHub, Streamlit
 
 ## Education
 - Ph.D. in Management (Enterprise Systems), Wayland Baptist University (2026–2030, expected)
