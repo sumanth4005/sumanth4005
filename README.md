@@ -1,6 +1,6 @@
 # Hi, I'm Sumanth Manthena
 
-Software engineer and PhD student in Computer and Information Systems with an M.S. in Information Systems (4.0 GPA). I build, evaluate and document practical AI and data applications in Python, taking them from prototype to something people can rely on: grounded answers, safety guardrails, human handoff and measured results.
+Software engineer and PhD student in Computer and Information Systems with an M.S. in Information Science (4.0 GPA). I build, evaluate and document practical AI and data applications in Python, taking them from prototype to something people can rely on: grounded answers, safety guardrails, human handoff and measured results.
 
 ## Experience
 - **Software Engineer, Profile DM Inc** (May 2024 – Aug 2026): Python/SQL workflows, ETL pipelines and REST API integrations for a financial services client; data validation, testing and CI/CD release support.
@@ -27,7 +27,7 @@ Software engineer and PhD student in Computer and Information Systems with an M.
 
 ## Education
 - Ph.D. in Computer and Information Systems, Wayland Baptist University (2026–2030, expected)
-- M.S. in Information Systems, Trine University (GPA 4.0, 2024)
+- M.S. in Information Science, Trine University (GPA 4.0, 2024)
 - B.Tech in Computer Science, JNTU Hyderabad (2021)
 
 📫 [LinkedIn](https://linkedin.com/in/sumanth-manthena) · sumanthrdy4005@gmail.com
