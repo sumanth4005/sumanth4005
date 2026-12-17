@@ -23,9 +23,9 @@ PhD student (Computer & Information Systems) · M.S. Information Science (4.0) �
 <sub>Portfolio projects: each one runs offline by default, and every number can be reproduced from the repo's own eval script.</sub>
 
 ### Tech stack
-**LLMs & agents:** RAG, tool calling, structured outputs, guardrails, OpenAI / Gemini APIs
-**Evaluation:** eval-set design, execution accuracy, hit@k / MRR, groundedness checks, release gates
-**Backend & data:** Python, SQL, SQLite, REST APIs, pandas, scikit-learn, pytest, GitHub Actions
+- **LLMs & agents:** RAG, tool calling, structured outputs, guardrails, OpenAI / Gemini APIs
+- **Evaluation:** eval-set design, execution accuracy, hit@k / MRR, groundedness checks, release gates
+- **Backend & data:** Python, SQL, SQLite, REST APIs, pandas, scikit-learn, pytest, GitHub Actions
 
 ### Education
 Ph.D. Computer & Information Systems, Wayland Baptist University (2026–2030) · M.S. Information Science, Trine University (4.0) · B.Tech CS, JNTU Hyderabad
