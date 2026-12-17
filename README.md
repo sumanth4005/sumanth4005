@@ -15,6 +15,7 @@ PhD student (Computer & Information Systems) · M.S. Information Science (4.0) �
 | Project | What it does | Result |
 |---|---|---|
 | [**Text-to-SQL Analytics Agent**](https://github.com/sumanth4005/text-to-sql-analytics-agent) | Plain-English questions → safe read-only SQL → answer + chart. 4 safety layers, self-correction | 24/24 execution accuracy · 4/4 unsafe requests handled · CI green |
+| [**LLM Eval & Regression Dashboard**](https://github.com/sumanth4005/llm-eval-regression-dashboard) | Release gate for LLM apps: paired comparison, McNemar test, PII/refusal graders, record/replay, HTML report | Catches 2 safety regressions that a flat 80% pass rate hides · CI green |
 | [**RAG: hybrid retrieval & reranking**](https://github.com/sumanth4005/rag-hybrid-retrieval-reranking) | BM25 vs dense vs hybrid (RRF) retrieval, reranking, cited JSON answers | 90.9% recall@1 · MRR 0.94 on 44 questions |
 | [**Tool-calling agent with guardrails**](https://github.com/sumanth4005/tool-calling-agent-guardrails) | Output validation, retries, model fallback, tracing | 100% task success vs 33% naive under 30% bad outputs |
 | [**LLM observability & monitoring**](https://github.com/sumanth4005/llm-observability-monitoring) | Latency, tokens, cost and quality traces + release gate | Version-vs-version regression gate |
