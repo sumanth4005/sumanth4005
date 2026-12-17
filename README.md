@@ -1,6 +1,6 @@
 # Sumanth Manthena
 **I build LLM systems that are measured before they ship: agents, RAG, evals and cost-aware routing.**
-PhD student (Computer & Information Systems) · M.S. Information Science (4.0) · 3+ years as a software engineer (Deloitte, Profile DM)
+PhD student (Computer & Information Systems) · M.S. Information Science (4.0) · 3+ years as a software engineer
 
 [LinkedIn](https://linkedin.com/in/sumanth-manthena) · [Email](mailto:sumanthrdy4005@gmail.com) · **Open to Summer 2027 AI/ML engineering internships and part-time applied-AI roles**
 
