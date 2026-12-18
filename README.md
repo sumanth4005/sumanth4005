@@ -2,6 +2,7 @@
 **AI engineer. I build LLM systems that are tested before they ship: agents, RAG, evals and cost-aware routing.**
 
 PhD student (Computer & Information Systems) · M.S. Information Science (4.0 GPA) · 3+ years as a software engineer
+
 **Open to Summer 2027 AI/ML engineering internships and part-time applied-AI roles** · [LinkedIn](https://linkedin.com/in/sumanth-manthena) · [Email](mailto:sumanthrdy4005@gmail.com)
 
 ---
